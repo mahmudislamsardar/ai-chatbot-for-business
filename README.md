@@ -1,4 +1,4 @@
-# Apex AI — Business Chatbot
+# AI — Business Chatbot
 
 A professional AI-powered chatbot web application built for business clients. Features a clean, executive-grade UI with a React frontend and Node.js/Express backend powered by Claude (Anthropic).
 
@@ -8,13 +8,13 @@ A professional AI-powered chatbot web application built for business clients. Fe
 
 ## Features
 
-- 💬 Real-time AI chat powered by Claude Sonnet
-- 🏢 Business-tuned system prompt (strategy, operations, communications)
-- ⚡ Quick action suggestions in the sidebar
-- 🔒 Rate limiting, CORS protection, and Helmet security headers
-- 📱 Fully responsive — works on desktop and mobile
-- 🧠 Per-session conversation memory (last 20 messages)
-- ✨ Typing indicator and smooth animations
+-  Real-time AI chat powered by Claude Sonnet
+-  Business-tuned system prompt (strategy, operations, communications)
+-  Quick action suggestions in the sidebar
+-  Rate limiting, CORS protection, and Helmet security headers
+-  Fully responsive — works on desktop and mobile
+- Per-session conversation memory (last 20 messages)
+-  Typing indicator and smooth animations
 
 ---
 
@@ -39,27 +39,27 @@ ai-business-chatbot/
 
 ---
 
-## Getting Started
+ Getting Started
 
-### Prerequisites
+ Prerequisites
 
 - Node.js 18+
 - An [Anthropic API key](https://console.anthropic.com/)
 
-### 1. Clone the repository
+ 1. Clone the repository
 
 ```bash
 git clone https://github.com/YOUR_USERNAME/ai-business-chatbot.git
 cd ai-business-chatbot
 ```
 
-### 2. Install dependencies
+ 2. Install dependencies
 
 ```bash
 npm run install:all
 ```
 
-### 3. Configure environment variables
+3. Configure environment variables
 
 ```bash
 cd server
